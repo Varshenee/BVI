@@ -1,0 +1,30 @@
+path: dataset/obstacle_yolo
+
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: stop_sign
+  1: person
+  2: bicycle
+  3: bus
+  4: truck
+  5: car
+  6: motorbike
+  7: reflective_cone
+  8: ashcan
+  9: warning_column
+  10: spherical_roadblock
+  11: pole
+  12: dog
+  13: tricycle
+  14: fire_hydrant
+  15: pothole
+  16: stairs
+  17: curb
+  18: drain
+  19: tree
+  20: autorickshaw
+  21: animal
+  22: barrier

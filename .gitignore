@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Dataset: never upload
+datasets/
+Obstacle Dataset/
+dataset/obstacle_yolo/
+
+# Training outputs
+runs/
+
+# Model files
+*.pt
+*.onnx
+*.engine
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Videos and generated media
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Editor and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local configuration
+.env
+outputs/
+
+# Generated test reports
+output_memory*.json
+
+videos/*_navigation.json
+videos/results.csv
+videos/labels.jpg.jpeg
+videos/*_navigation*.json
+# Generated run reports (demo outputs)
+videos/*_annotated*.json
+/output*.json
+evaluation_*.json
+
+# Visual SLAM maps and trajectories (generated per walk)
+*.npz
+trajectory*.csv
